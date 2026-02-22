@@ -1,3 +1,3 @@
 # API documentation
-- [.NET API](docs/api/dotnet/MRoessler.BlazorBottomSheet.md)
+- [.NET API](MRoessler.BlazorBottomSheet)
 - [JavaScript API](docs/api/js/BottomSheet.md)
