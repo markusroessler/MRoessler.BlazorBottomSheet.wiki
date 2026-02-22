@@ -1,0 +1,12 @@
+### [MRoessler\.BlazorBottomSheet](MRoessler.BlazorBottomSheet 'MRoessler\.BlazorBottomSheet').[BottomSheet](MRoessler.BlazorBottomSheet.BottomSheet 'MRoessler\.BlazorBottomSheet\.BottomSheet')
+
+## BottomSheet\.AllowMinimizedExpansion Property
+
+Whether to allow the user to minimize the sheet by dragging it \(Default: false\)
+
+```csharp
+public bool AllowMinimizedExpansion { get; set; }
+```
+
+#### Property Value
+[System\.Boolean](https://learn.microsoft.com/en-us/dotnet/api/system.boolean 'System\.Boolean')
