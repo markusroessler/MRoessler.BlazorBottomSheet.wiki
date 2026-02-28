@@ -10,4 +10,4 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 | Methods | |
 | :--- | :--- |
-| [AddBottomSheet\(this IServiceCollection\)](MRoessler.BlazorBottomSheet.ServiceCollectionExtensions.AddBottomSheet(thisMicrosoft.Extensions.DependencyInjection.IServiceCollection) 'MRoessler\.BlazorBottomSheet\.ServiceCollectionExtensions\.AddBottomSheet\(this Microsoft\.Extensions\.DependencyInjection\.IServiceCollection\)') | |
+| [AddBottomSheet\(this IServiceCollection, BottomSheetServicesConfiguration\)](MRoessler.BlazorBottomSheet.ServiceCollectionExtensions.AddBottomSheet(thisMicrosoft.Extensions.DependencyInjection.IServiceCollection,MRoessler.BlazorBottomSheet.BottomSheetServicesConfiguration) 'MRoessler\.BlazorBottomSheet\.ServiceCollectionExtensions\.AddBottomSheet\(this Microsoft\.Extensions\.DependencyInjection\.IServiceCollection, MRoessler\.BlazorBottomSheet\.BottomSheetServicesConfiguration\)') | Adds the BottomSheet services |
