@@ -3,6 +3,7 @@
 ## .NET API
 
 *   [MRoessler.BlazorBottomSheet](MRoessler.BlazorBottomSheet)
+    *   [ServiceCollectionExtensions](MRoessler.BlazorBottomSheet.ServiceCollectionExtensions)
     *   [BottomSheet](MRoessler.BlazorBottomSheet.BottomSheet)
     *   [BottomSheetOutlet](MRoessler.BlazorBottomSheet.BottomSheetOutlet)
     *   [MinimizedExpansionMarker](MRoessler.BlazorBottomSheet.MinimizedExpansionMarker)
