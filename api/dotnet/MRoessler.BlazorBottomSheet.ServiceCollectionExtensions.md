@@ -2,6 +2,8 @@
 
 ## ServiceCollectionExtensions Class
 
+Extensions for adding the required services to the DI\-Container
+
 ```csharp
 public static class ServiceCollectionExtensions
 ```

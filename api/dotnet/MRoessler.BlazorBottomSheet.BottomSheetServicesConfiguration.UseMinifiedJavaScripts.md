@@ -2,7 +2,7 @@
 
 ## BottomSheetServicesConfiguration\.UseMinifiedJavaScripts Property
 
-whether to load minified versions of JavaScript files \(Default: true\)
+Whether to load minified versions of JavaScript files \(Default: true\)
 
 ```csharp
 public bool UseMinifiedJavaScripts { get; init; }

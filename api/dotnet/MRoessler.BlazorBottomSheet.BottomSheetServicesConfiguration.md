@@ -2,6 +2,8 @@
 
 ## BottomSheetServicesConfiguration Class
 
+Optional config options
+
 ```csharp
 public sealed class BottomSheetServicesConfiguration
 ```
@@ -10,4 +12,4 @@ Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system
 
 | Properties | |
 | :--- | :--- |
-| [UseMinifiedJavaScripts](MRoessler.BlazorBottomSheet.BottomSheetServicesConfiguration.UseMinifiedJavaScripts 'MRoessler\.BlazorBottomSheet\.BottomSheetServicesConfiguration\.UseMinifiedJavaScripts') | whether to load minified versions of JavaScript files \(Default: true\) |
+| [UseMinifiedJavaScripts](MRoessler.BlazorBottomSheet.BottomSheetServicesConfiguration.UseMinifiedJavaScripts 'MRoessler\.BlazorBottomSheet\.BottomSheetServicesConfiguration\.UseMinifiedJavaScripts') | Whether to load minified versions of JavaScript files \(Default: true\) |
