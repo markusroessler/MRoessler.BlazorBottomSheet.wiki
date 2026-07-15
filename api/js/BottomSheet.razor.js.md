@@ -49,6 +49,7 @@ You may use this to listen for BottomSheetMoveEvents
     * [.BottomSheet](#BottomSheet+BottomSheet)
         * [new exports.BottomSheet(razorComp)](#new_BottomSheet+BottomSheet_new)
     * [.sheetElement](#BottomSheet+sheetElement) ⇒ <code>HTMLElement</code>
+    * [.refreshHeight()](#BottomSheet+refreshHeight)
     * [.dispose()](#BottomSheet+dispose)
 
 <a name="BottomSheet+BottomSheet"></a>
@@ -68,6 +69,13 @@ You may use this to listen for BottomSheetMoveEvents
 ### bottomSheet.sheetElement ⇒ <code>HTMLElement</code>
 **Kind**: instance property of [<code>BottomSheet</code>](#BottomSheet)  
 **Returns**: <code>HTMLElement</code> - the sheet element  
+<a name="BottomSheet+refreshHeight"></a>
+
+### bottomSheet.refreshHeight()
+Recomputes the height for the current expansion. 
+Can be invoked when the content height changed dynamically.
+
+**Kind**: instance method of [<code>BottomSheet</code>](#BottomSheet)  
 <a name="BottomSheet+dispose"></a>
 
 ### bottomSheet.dispose()
