@@ -49,6 +49,7 @@ You may use this to listen for BottomSheetMoveEvents
     * [.BottomSheet](#BottomSheet+BottomSheet)
         * [new exports.BottomSheet(razorComp)](#new_BottomSheet+BottomSheet_new)
     * [.sheetElement](#BottomSheet+sheetElement) ⇒ <code>HTMLElement</code>
+    * [.sheetTranslateY](#BottomSheet+sheetTranslateY) ⇒ <code>Number</code>
     * [.refreshHeight()](#BottomSheet+refreshHeight)
     * [.dispose()](#BottomSheet+dispose)
 
@@ -69,6 +70,11 @@ You may use this to listen for BottomSheetMoveEvents
 ### bottomSheet.sheetElement ⇒ <code>HTMLElement</code>
 **Kind**: instance property of [<code>BottomSheet</code>](#BottomSheet)  
 **Returns**: <code>HTMLElement</code> - the sheet element  
+<a name="BottomSheet+sheetTranslateY"></a>
+
+### bottomSheet.sheetTranslateY ⇒ <code>Number</code>
+**Kind**: instance property of [<code>BottomSheet</code>](#BottomSheet)  
+**Returns**: <code>Number</code> - the translateY transformation in pixels that was applied on the sheet  
 <a name="BottomSheet+refreshHeight"></a>
 
 ### bottomSheet.refreshHeight()
