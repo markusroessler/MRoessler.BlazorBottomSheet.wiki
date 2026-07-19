@@ -6,11 +6,11 @@
 public abstract class ExpansionMarker : Microsoft.AspNetCore.Components.ComponentBase
 ```
 
-Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') &#129106; [Microsoft\.AspNetCore\.Components\.ComponentBase](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.components.componentbase 'Microsoft\.AspNetCore\.Components\.ComponentBase') &#129106; ExpansionMarker
+Inheritance [System\.Object](https://learn.microsoft.com/en-us/dotnet/api/system.object 'System\.Object') → [Microsoft\.AspNetCore\.Components\.ComponentBase](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.components.componentbase 'Microsoft\.AspNetCore\.Components\.ComponentBase') → ExpansionMarker
 
 Derived  
-&#8627; [MinimizedExpansionMarker](MRoessler.BlazorBottomSheet.MinimizedExpansionMarker 'MRoessler\.BlazorBottomSheet\.MinimizedExpansionMarker')  
-&#8627; [NormalExpansionMarker](MRoessler.BlazorBottomSheet.NormalExpansionMarker 'MRoessler\.BlazorBottomSheet\.NormalExpansionMarker')
+↳ [MinimizedExpansionMarker](MRoessler.BlazorBottomSheet.MinimizedExpansionMarker 'MRoessler\.BlazorBottomSheet\.MinimizedExpansionMarker')  
+↳ [NormalExpansionMarker](MRoessler.BlazorBottomSheet.NormalExpansionMarker 'MRoessler\.BlazorBottomSheet\.NormalExpansionMarker')
 
 | Properties | |
 | :--- | :--- |
